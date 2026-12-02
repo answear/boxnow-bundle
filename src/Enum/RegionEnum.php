@@ -10,4 +10,5 @@ enum RegionEnum: string
     case Cyprus = 'el-CY';
     case Greece = 'el-GR';
     case Bulgaria = 'bg-BG';
+    case Slovenia = 'sl-SI';
 }
